@@ -53,3 +53,18 @@ hello, world!
 
 ### By applying the techniques described in Box 3.1, destroy the Foo controller and its associated actions.
 >`rails d controller Foo bar baz`
+
+
+## 3.4.3 - Layouts and embedded Ruby (Refactor)
+
+### Make a Contact page for the sample app.16 Following the model in Listing 3.15, first write a test for the existence of a page at the URL /static_pages/contact by testing for the title “Contact | Ruby on Rails Tutorial Sample App”. Get your test to pass by following the same steps as when making the About page in Section 3.3.3, including filling the Contact page with the content from Listing 3.40.
+`Finished in 0.511149s, 7.8255 runs/s, 15.6510 assertions/s.`
+
+  `1) Failure:`
+`StaticPagesControllerTest#test_should_get_contact [/home/valdinei/Área de Trabalho/RubyonRails/sample_app/test/controllers/static_pages_controller_test.rb:27]:`
+`<Contact | Ruby on Rails Tutorial Sample App> expected but was`
+`<| Ruby on Rails Tutorial Sample App>..`
+`Expected 0 to be >= 1.`
+
+`4 runs, 8 assertions, 1 failures, 0 errors, 0 skips`
+
