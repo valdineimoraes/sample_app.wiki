@@ -45,3 +45,11 @@
 ### By visiting the root route on the production server, verify that the deployment to Heroku succeeded.
 https://peaceful-inlet-23618.herokuapp.com/
 hello, world!
+
+
+## 3.2.1 Generated static pages
+### Generate a controller called Foo with actions bar and baz.
+>`rails g controller Foo bar baz`
+
+### By applying the techniques described in Box 3.1, destroy the Foo controller and its associated actions.
+>`rails d controller Foo bar baz`
