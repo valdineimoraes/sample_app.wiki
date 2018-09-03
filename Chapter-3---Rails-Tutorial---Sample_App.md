@@ -54,17 +54,52 @@ hello, world!
 ### By applying the techniques described in Box 3.1, destroy the Foo controller and its associated actions.
 >`rails d controller Foo bar baz`
 
+## 3.4.2 Adding page titles (Green)
+
+### You may have noticed some repetition in the Static Pages controller test (Listing 3.24). In particular, the base title, “Ruby on Rails Tutorial Sample App”, is the same for every title test. Using the special function setup, which is automatically run before every test, verify that the tests in Listing 3.30 are still green. (Listing 3.30 uses an instance variable, seen briefly in Section 2.2.2 and covered further in Section 4.4.5, combined with string interpolation, which is covered further in Section 4.2.2.)
+`Running:`
+`Finished in 0.126899s, 23.6409 runs/s, 47.2817 assertions/s.`
+`3 runs, 6 assertions, 0 failures, 0 errors, 0 skips`
+
 
 ## 3.4.3 - Layouts and embedded Ruby (Refactor)
 
 ### Make a Contact page for the sample app.16 Following the model in Listing 3.15, first write a test for the existence of a page at the URL /static_pages/contact by testing for the title “Contact | Ruby on Rails Tutorial Sample App”. Get your test to pass by following the same steps as when making the About page in Section 3.3.3, including filling the Contact page with the content from Listing 3.40.
-`Finished in 0.511149s, 7.8255 runs/s, 15.6510 assertions/s.`
 
-  `1) Failure:`
-`StaticPagesControllerTest#test_should_get_contact [/home/valdinei/Área de Trabalho/RubyonRails/sample_app/test/controllers/static_pages_controller_test.rb:27]:`
-`<Contact | Ruby on Rails Tutorial Sample App> expected but was`
-`<| Ruby on Rails Tutorial Sample App>..`
-`Expected 0 to be >= 1.`
+`sample_app git:(static-pages)  rails test      `
+`Running via Spring preloader in process 16984`
+`Run options: --seed 13953`
+`# Running:`
+`Finished in 0.133117s, 30.0488 runs/s, 60.0976 assertions/s.`
+`4 runs, 8 assertions, 0 failures, 0 errors, 0 skips`
 
-`4 runs, 8 assertions, 1 failures, 0 errors, 0 skips`
+## 3.4.4 Setting the root route
+### Adding the root route in Listing 3.41 leads to the creation of a Rails helper called root_url (in analogy with helpers like static_pages_home_url). By filling in the code marked FILL_IN in Listing 3.42, write a test for the root route.
+
+`test "should get root" do`
+`get root_url`
+`assert_response :success`
+`end`
+
+### Due to the code in Listing 3.41, the test in the previous exercise is already green. In such a case, it’s harder to be confident that we’re actually testing what we think we’re testing, so modify the code in Listing 3.41 by commenting out the root route to get to red (Listing 3.43). (We’ll talk more about Ruby comments in Section 4.2.1.) Then uncomment it (thereby restoring the original Listing 3.41) and verify that you get back to green.
+
+### with the root route
+`Running via Spring preloader in process 17113`
+`Run options: --seed 50431`
+`# Running:`
+`Finished in 0.113485s, 35.2471 runs/s, 35.2471 assertions/s.`
+`4 runs, 4 assertions, 0 failures, 0 errors, 0 skips`
+
+
+### without the root route
+
+`Running via Spring preloader in process 17186`
+`Run options: --seed 56409`
+`# Running:`
+`Finished in 0.120621s, 33.1617 runs/s, 24.8713 assertions/s.`
+  `1) Error:`
+`StaticPagesControllerTest#test_should_get_root:`
+`NameError: undefined local variable or method `root_url' for #<StaticPagesControllerTest:0x000055e21c1e4b60>`
+    `test/controllers/static_pages_controller_test.rb:6:in `block in <class:StaticPagesControllerTest>'`
+`4 runs, 3 assertions, 0 failures, 1 errors, 0 skips`
 
