@@ -43,4 +43,5 @@
 
 
 ### By visiting the root route on the production server, verify that the deployment to Heroku succeeded.
-![heroku sample app](https://drive.google.com/drive/u/0/folders/1MnKuEpAvrnJ6e8PWkftAgoOVPYbHfb7Q)
+https://peaceful-inlet-23618.herokuapp.com/
+hello, world!
