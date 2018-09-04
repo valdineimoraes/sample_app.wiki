@@ -143,7 +143,41 @@ irb(main):007:0> yeller(['o', 'l', 'd'])
 `=> "oarfob"`
 
 ## 4.3.3 Hashes and symbols
+### Define a hash with the keys 'one', 'two', and 'three', and the values 'uno', 'dos', and 'tres'. Iterate over the hash, and for each key/value pair print out "'#{key}' in Spanish is '#{value}'".
 
+`irb(main):022:0> hash = {one: "uno", two: "dos", three: "tres"}`
+`=> {:one=>"uno", :two=>"dos", :three=>"tres"}`
+`irb(main):023:0> hash.each do |key, value|`
+`irb(main):024:1* puts "'#{key}' in Spanish is '#{value}'."`
+`irb(main):025:1> end`
+`'one' in Spanish is 'uno'.`
+`'two' in Spanish is 'dos'.`
+`'three' in Spanish is 'tres'.`
+`=> {:one=>"uno", :two=>"dos", :three=>"tres"}`
+`irb(main):026:0> `
+
+### Create three hashes called person1, person2, and person3, with first and last names under the keys :first and :last. Then create a params hash so that params[:father] is person1, params[:mother] is person2, and params[:child] is person3. Verify that, for example, params[:father][:first] has the right value.
+
+`irb(main):027:0> person1 = {first: "Valdinei", last:"Moraes"}`
+`=> {:first=>"Valdinei", :last=>"Moraes"}`
+`irb(main):028:0> person2 = {first: "Marilene", last:"Lacerda"}`
+`=> {:first=>"Marilene", :last=>"Lacerda"}`
+`irb(main):029:0> person3 = {first: "Emanuele", last:"Moraes"}`
+`=> {:first=>"Emanuele", :last=>"Moraes"}`
+`irb(main):030:0> params = {:father => person1, :mother => person2, :child => person3}`
+`=> {:father=>{:first=>"Valdinei", :last=>"Moraes"}, :mother=>{:first=>"Marilene", :last=>"Lacerda"}, :child=>{:first=>"Emanuele", :last=>"Moraes"}}`
+`irb(main):031:0> params[:father][:first]`
+`=> "Valdinei"`
+`irb(main):032:0> params[:mother][:first]`
+`=> "Marilene"`
+`irb(main):033:0> params[:child][:first]`
+`=> "Emanuele"`
+
+
+### Define a hash with symbol keys corresponding to name, email, and a “password digest”, and values equal to your name, your email address, and a random string of 16 lower-case letters.
+
+
+### Find an online version of the Ruby API and read about the Hash method merge. What is the value of the following expression?
 
 
 
