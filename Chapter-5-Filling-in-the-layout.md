@@ -22,7 +22,7 @@ Using the # in line, the image no longer appears in the code.
 
 With display:none, the image doesn't appear on the view, but the code is still present on the source-code.
 
-## [5.1.3 Parciais](https://www.railstutorial.org/book/filling_in_the_layout#sec-partials)
+## [5.1.3 Partials](https://www.railstutorial.org/book/filling_in_the_layout#sec-partials)
 
 ### 1 - Replace the default Rails head with the call to render shown in Listing 5.18. Hint: For convenience, cut the default header rather than just deleting it.
 
