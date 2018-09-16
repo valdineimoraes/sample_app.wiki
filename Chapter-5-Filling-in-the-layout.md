@@ -37,3 +37,7 @@ With display:none, the image doesn't appear on the view, but the code is still p
 `<%= stylesheet_link_tag 'application', media: 'all',`
 `'data-turbolinks-track': 'reload' %>`
 `<%= javascript_include_tag 'application', 'data-turbolinks-track': 'reload' %>`
+
+## [5.2 Sass and the asset pipeline](https://www.railstutorial.org/book/filling_in_the_layout#sec-sass_and_the_asset_pipeline)
+
+### 
