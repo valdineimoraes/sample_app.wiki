@@ -40,4 +40,12 @@ With display:none, the image doesn't appear on the view, but the code is still p
 
 ## [5.2 Sass and the asset pipeline](https://www.railstutorial.org/book/filling_in_the_layout#sec-sass_and_the_asset_pipeline)
 
-### 
+
+### 1. As suggested in Section 5.2.2, go through the steps to convert the footer CSS from Listing 5.17 to Listing 5.20 to SCSS by hand.
+
+`Changes h1 centralized and also in the footer`
+
+## [5.3 links de layout](https://www.railstutorial.org/book/filling_in_the_layout#sec-layout_links)
+
+
+
